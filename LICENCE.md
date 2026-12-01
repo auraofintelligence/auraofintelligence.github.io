@@ -1,6 +1,6 @@
-# Aura of Intelligence Public Source Licence
+# Strange But True Public Source Licence
 
-Copyright (c) 2026 Luke Nathan Hayes / Aura of Intelligence.
+Copyright (c) 2026 Luke Nathan Hayes / Strange But True / Aura of Intelligence.
 All rights reserved except as allowed below.
 
 This is a plain-language licence for auraofintelligence.github.io.
@@ -15,9 +15,9 @@ You may use a personal AI assistant to help read, explain or adapt the repo for 
 
 If you use or adapt the work, give clear credit:
 
-Based on auraofintelligence.github.io by Luke Nathan Hayes / Aura of Intelligence.
+Based on auraofintelligence.github.io by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
 Original project: https://github.com/auraofintelligence/auraofintelligence.github.io
-Used under the Aura of Intelligence Public Source Licence.
+Used under the Strange But True Public Source Licence.
 
 ## 2. What You Cannot Do Without Permission
 
@@ -46,7 +46,7 @@ You are responsible for what you put into the tool, what you export, and where y
 
 ## 5. Third-Party Material
 
-This licence only covers original material created by Luke Nathan Hayes / Aura of Intelligence.
+This licence only covers original material created by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
 
 Third-party libraries, fonts, APIs, platforms, services or embedded material keep their own licences.
 
@@ -60,6 +60,6 @@ You may not use it to mislead people about privacy, security, law, finance, heal
 
 This repo is provided as-is.
 
-Luke Nathan Hayes / Aura of Intelligence make no warranties and accept no liability for how you use, adapt, interpret, deploy or rely on this material.
+Luke Nathan Hayes / Strange But True / Aura of Intelligence make no warranties and accept no liability for how you use, adapt, interpret, deploy or rely on this material.
 
 Public prototypes are not finished legal, medical, financial, privacy, security, public-safety, governance, crypto, AI-governance or production infrastructure unless Luke Nathan Hayes explicitly says so in writing.
