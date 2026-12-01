@@ -35,7 +35,7 @@ npx serve .
 
 ## Licence
 
-[LICENCE.md](LICENCE.md): the Aura of Intelligence Public Source Licence,
+[LICENCE.md](LICENCE.md): the Strange But True Public Source Licence,
 non-commercial use free, commercial rights reserved.
 
 ---
