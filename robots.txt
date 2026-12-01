@@ -86,7 +86,6 @@ Allow: /straddie-twins/
 Allow: /strange-but-true/
 Allow: /strange-but-true-cosmic-nexus/
 Allow: /strange-but-true-desire-atlas/
-Allow: /strange-but-true-travel-oracle/
 Allow: /tiggy-bestmann/
 Allow: /aura-disaster-resilience/
 Allow: /aura-whole-of-life/
@@ -122,6 +121,26 @@ Allow: /UNGA81-Luke-Hayes/
 Allow: /virtual-solar-swarm/
 
 # Search discovery is separate from foundation-model training collection.
+
+# Public-site audit, 1 December 2026.
+Allow: /aura-genesis-observer-studio/
+Allow: /sovereign-capacity-lab/
+Allow: /document-timeline-experiment/
+Allow: /Coimas-Opportunity-Engine/
+Allow: /joyful-responsible-abundance/
+Allow: /aura-civic-establishment/
+Allow: /p4a-membership/
+Allow: /aura-affinity/
+Allow: /auraofintelligence.github.io/
+Allow: /Redlands_draft_ES2026-2031/
+Allow: /two-dogs-podcast-backend/
+Allow: /event-search-QLD/
+Allow: /p4a-xyz-cinema/
+Allow: /Amity-Cinema-Circle/
+Disallow: /redlands-mayoral-command-centre/
+Disallow: /wildlife-rescue-minjerribah/
+Disallow: /strange-but-true-travel-oracle/
+
 User-agent: OAI-SearchBot
 Allow: /carnival-of-opportunities/
 Allow: /redlands-mayoral-campaign/
@@ -193,7 +212,6 @@ Allow: /straddie-twins/
 Allow: /strange-but-true/
 Allow: /strange-but-true-cosmic-nexus/
 Allow: /strange-but-true-desire-atlas/
-Allow: /strange-but-true-travel-oracle/
 Allow: /tiggy-bestmann/
 Allow: /aura-disaster-resilience/
 Allow: /aura-whole-of-life/
@@ -204,6 +222,29 @@ Allow: /aura-teacher-training/
 Allow: /aura-verse-box/
 Allow: /aura-genesis-geode-atlas/
 Allow: /i-C-infinity-music-universe/
+
+# Public-site audit, 1 December 2026.
+Allow: /aura-genesis-observer-studio/
+Allow: /sovereign-capacity-lab/
+Allow: /document-timeline-experiment/
+Allow: /Coimas-Opportunity-Engine/
+Allow: /joyful-responsible-abundance/
+Allow: /aura-civic-establishment/
+Allow: /p4a-membership/
+Allow: /aura-affinity/
+Allow: /ready-set-co-op-cultural-intelligence-node/
+Allow: /auraofintelligence.github.io/
+Allow: /outreach-cms/
+Allow: /Redlands_draft_ES2026-2031/
+Allow: /two-dogs-podcast-backend/
+Allow: /Redlands_discovers_Luke_Hayes/
+Allow: /event-search-QLD/
+Allow: /p4a-xyz-cinema/
+Allow: /global-group-marriages/
+Allow: /Amity-Cinema-Circle/
+Disallow: /redlands-mayoral-command-centre/
+Disallow: /wildlife-rescue-minjerribah/
+Disallow: /strange-but-true-travel-oracle/
 
 User-agent: Claude-SearchBot
 Allow: /carnival-of-opportunities/
@@ -276,7 +317,6 @@ Allow: /straddie-twins/
 Allow: /strange-but-true/
 Allow: /strange-but-true-cosmic-nexus/
 Allow: /strange-but-true-desire-atlas/
-Allow: /strange-but-true-travel-oracle/
 Allow: /tiggy-bestmann/
 Allow: /aura-disaster-resilience/
 Allow: /aura-whole-of-life/
@@ -286,6 +326,29 @@ Allow: /world-travel-patterns/
 Allow: /aura-teacher-training/
 Allow: /aura-verse-box/
 Allow: /i-C-infinity-music-universe/
+
+# Public-site audit, 1 December 2026.
+Allow: /aura-genesis-observer-studio/
+Allow: /sovereign-capacity-lab/
+Allow: /document-timeline-experiment/
+Allow: /Coimas-Opportunity-Engine/
+Allow: /joyful-responsible-abundance/
+Allow: /aura-civic-establishment/
+Allow: /p4a-membership/
+Allow: /aura-affinity/
+Allow: /ready-set-co-op-cultural-intelligence-node/
+Allow: /auraofintelligence.github.io/
+Allow: /outreach-cms/
+Allow: /Redlands_draft_ES2026-2031/
+Allow: /two-dogs-podcast-backend/
+Allow: /Redlands_discovers_Luke_Hayes/
+Allow: /event-search-QLD/
+Allow: /p4a-xyz-cinema/
+Allow: /global-group-marriages/
+Allow: /Amity-Cinema-Circle/
+Disallow: /redlands-mayoral-command-centre/
+Disallow: /wildlife-rescue-minjerribah/
+Disallow: /strange-but-true-travel-oracle/
 
 User-agent: GPTBot
 Disallow: /carnival-of-opportunities/
@@ -370,6 +433,28 @@ Disallow: /aura-verse-box/
 Disallow: /aura-genesis-geode-atlas/
 Disallow: /i-C-infinity-music-universe/
 
+# Public-site audit, 1 December 2026.
+Disallow: /aura-genesis-observer-studio/
+Disallow: /sovereign-capacity-lab/
+Disallow: /document-timeline-experiment/
+Disallow: /Coimas-Opportunity-Engine/
+Disallow: /joyful-responsible-abundance/
+Disallow: /aura-civic-establishment/
+Disallow: /p4a-membership/
+Disallow: /aura-affinity/
+Disallow: /ready-set-co-op-cultural-intelligence-node/
+Disallow: /auraofintelligence.github.io/
+Disallow: /outreach-cms/
+Disallow: /Redlands_draft_ES2026-2031/
+Disallow: /two-dogs-podcast-backend/
+Disallow: /Redlands_discovers_Luke_Hayes/
+Disallow: /event-search-QLD/
+Disallow: /p4a-xyz-cinema/
+Disallow: /global-group-marriages/
+Disallow: /Amity-Cinema-Circle/
+Disallow: /redlands-mayoral-command-centre/
+Disallow: /wildlife-rescue-minjerribah/
+
 User-agent: ClaudeBot
 Disallow: /carnival-of-opportunities/
 Disallow: /redlands-mayoral-campaign/
@@ -451,6 +536,28 @@ Disallow: /world-travel-patterns/
 Disallow: /aura-teacher-training/
 Disallow: /aura-verse-box/
 Disallow: /i-C-infinity-music-universe/
+
+# Public-site audit, 1 December 2026.
+Disallow: /aura-genesis-observer-studio/
+Disallow: /sovereign-capacity-lab/
+Disallow: /document-timeline-experiment/
+Disallow: /Coimas-Opportunity-Engine/
+Disallow: /joyful-responsible-abundance/
+Disallow: /aura-civic-establishment/
+Disallow: /p4a-membership/
+Disallow: /aura-affinity/
+Disallow: /ready-set-co-op-cultural-intelligence-node/
+Disallow: /auraofintelligence.github.io/
+Disallow: /outreach-cms/
+Disallow: /Redlands_draft_ES2026-2031/
+Disallow: /two-dogs-podcast-backend/
+Disallow: /Redlands_discovers_Luke_Hayes/
+Disallow: /event-search-QLD/
+Disallow: /p4a-xyz-cinema/
+Disallow: /global-group-marriages/
+Disallow: /Amity-Cinema-Circle/
+Disallow: /redlands-mayoral-command-centre/
+Disallow: /wildlife-rescue-minjerribah/
 
 User-agent: Google-Extended
 Disallow: /carnival-of-opportunities/
@@ -646,3 +753,26 @@ Sitemap: https://auraofintelligence.github.io/tiggy-bestmann/sitemap.xml
 Sitemap: https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/sitemap.xml
 Sitemap: https://auraofintelligence.github.io/redlands-mayoral-campaign/sitemap.xml
 Sitemap: https://auraofintelligence.github.io/carnival-of-opportunities/sitemap.xml
+
+# Public-site audit, 1 December 2026.
+Disallow: /aura-genesis-observer-studio/
+Disallow: /sovereign-capacity-lab/
+Disallow: /document-timeline-experiment/
+Disallow: /Coimas-Opportunity-Engine/
+Disallow: /joyful-responsible-abundance/
+Disallow: /aura-civic-establishment/
+Disallow: /p4a-membership/
+Disallow: /aura-affinity/
+Disallow: /ready-set-co-op-cultural-intelligence-node/
+Disallow: /auraofintelligence.github.io/
+Disallow: /outreach-cms/
+Disallow: /Redlands_draft_ES2026-2031/
+Disallow: /two-dogs-podcast-backend/
+Disallow: /Redlands_discovers_Luke_Hayes/
+Disallow: /event-search-QLD/
+Disallow: /p4a-xyz-cinema/
+Disallow: /global-group-marriages/
+Disallow: /Amity-Cinema-Circle/
+Disallow: /redlands-mayoral-command-centre/
+Disallow: /wildlife-rescue-minjerribah/
+
